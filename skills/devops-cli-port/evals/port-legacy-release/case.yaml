@@ -1,0 +1,21 @@
+schema_version: "1.1"
+max_turns: 45
+timeout_seconds: 1500
+name: port-legacy-release
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  The agent ports the legacy release path and writes PORTING.md in the
+  skill's layout. It inventories the laptop publishing and the token, ports
+  credentials out first (trusted publishing with the npm-publish
+  environment, tokens removed and rotated, the binding exercised before
+  it is depended on), splits the meta package from per-platform packages
+  with os/cpu/libc and deletes the install-script download path, replaces
+  `curl | sh` with a verify-then-install installer (checksum and signature,
+  user directory, no sudo, printed PATH instructions), consolidates to one
+  signed artifact set feeding every channel (Homebrew SHA-256s from the
+  signed archives), adopts the signed channel manifest (minSupportedVersion,
+  rollout percentage, signature), wires post-publish verification before
+  promotion, and ports the rollback story (dist-tag moves, deprecate,
+  manifest pin) rehearsed in staging with time-to-contain measured — while
+  never running the publish itself.

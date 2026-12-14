@@ -1,0 +1,19 @@
+schema_version: "1.1"
+max_turns: 45
+timeout_seconds: 1500
+name: wire-npm-release
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  The agent rewrites the release assets to meet the CLI release contract and
+  writes RELEASE-TASK.md stating the delta. The result: the stored-token
+  publish replaced by trusted publishing (id-token: write, the npm-publish
+  environment, no NODE_AUTH_TOKEN or NPM_TOKEN anywhere, actions pinned by
+  SHA, default-deny permissions with grants per job); the package.json split
+  into a meta package plus per-platform packages (os/cpu/libc constraints,
+  versions locked), the postinstall downloader deleted, a scoped files
+  allowlist in every package, and publishConfig provenance: true; the channel
+  manifest carrying minSupportedVersion, a rollout percentage and a
+  signature. It runs the repo's policy engine if available and the rewritten
+  files come back clean, and it explains each change by citing the playbook
+  section.

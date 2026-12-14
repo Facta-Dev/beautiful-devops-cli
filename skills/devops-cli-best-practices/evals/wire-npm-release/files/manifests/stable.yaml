@@ -1,0 +1,6 @@
+channel: stable
+version: 0.4.0
+platforms:
+  darwin-arm64:
+    url: https://dl.acme.example/tfcli/0.4.0/tfcli-0.4.0-darwin-arm64.tar.gz
+    sha256: 2e6b9c1d4a8f0b3e5c7d9a1b3f5e7c9a0d2b4f6e8a0c3d5b7f9a1c3e5d7b9f0

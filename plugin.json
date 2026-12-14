@@ -1,0 +1,69 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "beautiful-devops-cli",
+  "version": "0.1.0",
+  "description": "Ship, review, and port CLI release pipelines: three skills distilled from the facta CLI release playbook (npm trusted publishing, one signed build per target, signed update channels), plus a policy pack that proves each rule fires.",
+  "author": {
+    "name": "Facta-Dev",
+    "url": "https://github.com/Facta-Dev"
+  },
+  "homepage": "https://facta.dev/products/beautiful",
+  "repository": "https://github.com/Facta-Dev/beautiful-devops-cli",
+  "license": "MIT",
+  "keywords": [
+    "agents",
+    "apt",
+    "attestation",
+    "best-practices",
+    "brew",
+    "channel",
+    "code-review",
+    "cosign",
+    "devops",
+    "docker",
+    "homebrew",
+    "installer",
+    "npm",
+    "oidc",
+    "policy",
+    "porting",
+    "provenance",
+    "release",
+    "sbom",
+    "skill",
+    "update",
+    "winget"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Beautiful DevOps CLI",
+        "shortDescription": "Ship, review, port CLI updates",
+        "longDescription": "Three skills for release engineering on npm, GitHub Releases, Homebrew, WinGet, apt/dnf and Docker, distilled from the facta CLI release playbook (trusted publishing, one signed build per target, signed update channels).\n\ndevops-cli-best-practices guides new release work: npm trusted publishing (OIDC) with provenance and no stored tokens; a meta package plus per-platform packages with os/cpu/libc constraints and no install scripts; one signed build per target feeding every channel; signed update manifests with canary/beta/stable channels, staged rollouts and a min-supported gate; installers that verify then install in user space; and rollback by pointer, never deletion.\n\ndevops-cli-review reviews release workflows, package layouts, channel recipes, installers and update manifests against the same contract and returns a prioritized report. Credential exposure and the unverified install path rank above everything. Every finding cites a file and line, the playbook rule it breaks, and the smallest fix.\n\ndevops-cli-port moves an existing pipeline onto the contract — laptop publishing with stored tokens onto trusted publishing, curl | sh installers onto verify-then-install installs, per-channel rebuilds onto one signed binary set, plain-text update feeds onto signed manifests — porting the rollback story first and writing a PORTING.md.\n\nThe skills contain instructions and reference text only. They make no network calls and collect no data. A policy pack (stdlib Python rules with failing and passing fixtures) in the GitHub repository proves each machine-checkable rule fires; every rule maps one-to-one to a playbook section and can be ported to a workflow-policy checker.",
+        "developerName": "Facta-Dev",
+        "category": "Developer Tools",
+        "capabilities": [
+          "Ship CLI release pipelines on npm, Homebrew, WinGet, apt/rpm and Docker",
+          "Review release setups with cited playbook rules",
+          "Port legacy release pipelines onto the contract",
+          "Enforce the machine-checkable rules with a proven policy pack"
+        ],
+        "websiteURL": "https://github.com/Facta-Dev/beautiful-devops-cli",
+        "supportURL": "https://github.com/Facta-Dev/beautiful-devops-cli/issues",
+        "privacyPolicyURL": "https://github.com/Facta-Dev/beautiful-devops-cli/blob/main/PRIVACY.md",
+        "termsOfServiceURL": "https://github.com/Facta-Dev/beautiful-devops-cli/blob/main/PRIVACY.md",
+        "defaultPrompt": [
+          "Review this CLI publish workflow against the release contract",
+          "Split this npm package into meta plus per-platform packages",
+          "Write a signed update manifest with a staged rollout"
+        ],
+        "brandColor": "#24486B",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      },
+      "publication": {
+        "release_notes": "Initial release: three CLI release skills, the policy pack with proven rules, and the channel DoD checklists."
+      }
+    }
+  }
+}

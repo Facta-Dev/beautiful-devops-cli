@@ -1,0 +1,9 @@
+{
+  "name": "@acme/tfcli",
+  "version": "0.4.0",
+  "bin": { "tfc": "bin/tfc.js" },
+  "scripts": {
+    "test": "vitest run",
+    "postinstall": "node scripts/download-binary.js"
+  }
+}

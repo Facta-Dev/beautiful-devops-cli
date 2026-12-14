@@ -1,0 +1,15 @@
+name: publish
+on:
+  pull_request_target:
+    branches: [main]
+  workflow_dispatch: {}
+env:
+  NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - run: npm publish --access public

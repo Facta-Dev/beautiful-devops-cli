@@ -1,0 +1,14 @@
+name: promote-channel
+on: { workflow_dispatch: { inputs: { version: { required: true } } } }
+permissions: { contents: read }
+jobs:
+  verify-channels:
+    runs-on: ubuntu-latest
+    steps:
+      - run: ./scripts/verify-channels.sh clean-install
+  promote:
+    needs: verify-channels
+    runs-on: ubuntu-latest
+    steps:
+      - run: npm dist-tag add @heimdall/cli@1.9.1 latest
+      - run: ./scripts/upload-channel-manifest.sh stable

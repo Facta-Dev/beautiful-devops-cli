@@ -1,0 +1,10 @@
+{
+  "name": "@heimdall/cli",
+  "version": "1.9.0",
+  "bin": { "hmd": "bin/hmd.js" },
+  "scripts": {
+    "test": "vitest run",
+    "postinstall": "node scripts/fetch-platform-binary.js"
+  },
+  "files": ["bin/hmd.js", "LICENSE", "README.md"]
+}

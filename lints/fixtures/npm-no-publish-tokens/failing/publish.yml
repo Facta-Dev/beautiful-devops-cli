@@ -1,0 +1,11 @@
+name: publish-npm
+on: { workflow_dispatch: {} }
+permissions: { contents: read, id-token: write }
+env:
+  NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    permissions: { contents: read, id-token: write }
+    steps:
+      - run: npm publish packages/meta --provenance --access public --tag next

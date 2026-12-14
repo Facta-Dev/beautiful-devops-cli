@@ -1,0 +1,12 @@
+name: publish-npm
+on:
+  workflow_dispatch: {}
+  pull_request_target:
+    branches: [main]
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: ./scripts/audit-package-contents.sh
+      - run: npm publish packages/meta --provenance --access public --tag next

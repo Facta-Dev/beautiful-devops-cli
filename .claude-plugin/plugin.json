@@ -1,0 +1,37 @@
+{
+  "name": "beautiful-devops-cli",
+  "version": "0.1.0",
+  "description": "Ship, review, and port CLI release pipelines: three skills distilled from the facta CLI release playbook (npm trusted publishing, one signed build per target, signed update channels), plus a policy pack that proves each rule fires.",
+  "license": "MIT",
+  "author": {
+    "name": "Facta-Dev",
+    "url": "https://github.com/Facta-Dev"
+  },
+  "homepage": "https://facta.dev/products/beautiful",
+  "repository": "https://github.com/Facta-Dev/beautiful-devops-cli",
+  "keywords": [
+    "agents",
+    "apt",
+    "attestation",
+    "best-practices",
+    "brew",
+    "channel",
+    "changelog",
+    "code-review",
+    "cosign",
+    "devops",
+    "docker",
+    "homebrew",
+    "installer",
+    "npm",
+    "oidc",
+    "policy",
+    "porting",
+    "provenance",
+    "release",
+    "sbom",
+    "skill",
+    "update",
+    "winget"
+  ]
+}

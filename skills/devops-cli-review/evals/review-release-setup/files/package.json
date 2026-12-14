@@ -1,0 +1,8 @@
+{
+  "name": "@northwind/qc",
+  "version": "2.1.0",
+  "bin": { "qc": "bin/qc.js" },
+  "scripts": {
+    "install": "node ./install-native.js"
+  }
+}

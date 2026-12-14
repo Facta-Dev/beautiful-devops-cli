@@ -1,0 +1,11 @@
+name: publish-npm
+on: { workflow_dispatch: { inputs: { version: { required: true } } } }
+permissions: { contents: read }
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment: npm-publish
+    permissions: { contents: read }
+    steps:
+      - run: ./scripts/audit-package-contents.sh
+      - run: npm publish packages/meta --access public --tag next

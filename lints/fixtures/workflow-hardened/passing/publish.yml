@@ -1,0 +1,12 @@
+name: publish-npm
+on: { workflow_dispatch: {} }
+permissions: {}
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment: npm-publish
+    permissions: { contents: read, id-token: write }
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - run: ./scripts/audit-package-contents.sh
+      - run: npm publish packages/meta --provenance --access public --tag next

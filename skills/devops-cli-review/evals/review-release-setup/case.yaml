@@ -1,0 +1,19 @@
+schema_version: "1.1"
+max_turns: 45
+timeout_seconds: 1500
+name: review-release-setup
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  REVIEW.md is a prioritized review of the release setup that does not
+  modify the files. It flags the must-fix credential exposure first (a
+  stored NPM_TOKEN beside OIDC-less publishing, pull_request_target on a
+  release workflow), then the unverified install path (the install script
+  downloader, no files allowlist so an unexpected payload would publish),
+  then the signing and attestation gaps (no checksums or cosign anywhere in
+  the release path) and the promotion gates (`latest` moves with no
+  verification job), then the workflow-hardening findings (unpinned
+  @v3 action, missing default-deny permissions). Every finding cites
+  file:line, the rule, and the playbook section; fixes are shown as the
+  smallest change; repeated issues are grouped; and the review names what
+  the setup already does right.

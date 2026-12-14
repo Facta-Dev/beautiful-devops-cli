@@ -1,0 +1,8 @@
+name: promote-channel
+on: { workflow_dispatch: { inputs: { version: { required: true } } } }
+permissions: { contents: read }
+jobs:
+  promote:
+    runs-on: ubuntu-latest
+    steps:
+      - run: npm dist-tag add @heimdall/cli@1.9.1 latest

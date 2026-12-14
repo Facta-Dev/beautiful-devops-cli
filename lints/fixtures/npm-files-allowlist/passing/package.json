@@ -1,0 +1,8 @@
+{
+  "name": "@heimdall/cli-linux-x64-musl",
+  "version": "1.9.0",
+  "os": ["linux"],
+  "cpu": ["x64"],
+  "libc": ["musl"],
+  "files": ["bin/hmd", "LICENSE"]
+}
