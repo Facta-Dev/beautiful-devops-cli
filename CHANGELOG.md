@@ -20,6 +20,18 @@ All notable changes to this project are listed here. Versions follow
 
 ### Changed
 
+- **The `container-image-reviewer` agent.** A core review agent authored
+  from this repo's own `PLAYBOOK_DEVOPS_CLI.md` — the Docker contract §5.5,
+  with §4 signing and attestations, §5.6 verify-then-install, §6 promotion,
+  §7 pipeline gates, §10 hardening and §13 anti-patterns — judging the
+  container image as a release artifact: pinned minimal base and digest,
+  non-root and minimal surface, build determinism, SBOM/provenance
+  attestation, signing, registry choice, and how tags and docs integrate the
+  update-channel contract. Findings follow the pack's review shape
+  ([BLOCK]/[WARN]/[PASS] one per line with file anchors and the smallest
+  fix) with an APPROVE/BLOCK verdict and an explicit statement of what stays
+  unjudged — registry truth, image execution and cluster admission policy
+  remain with the pipeline's verification nodes and human approval.
 - **Graders split into narrow single-assertion graders.** The compound
   eval graders across the three skills were rewritten as one observable
   check per grader — a single file check or one trace check — so a judge

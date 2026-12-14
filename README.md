@@ -41,7 +41,7 @@ repository.
 
 ### Changelog
 
-Every change to this repository is recorded in [CHANGELOG.md](CHANGELOG.md) — Keep a Changelog format, dated entries, newest first (see CLAUDE.md for the convention). Latest, in one line: **Graders split into single-assertion graders with normalized front matter, eval-run artifacts made local-only, the changelog convention established, and a new `channel-listing-optimizer` core agent bringing ei2's SEO/GEO listing methodology to the pack's distribution channels.**. Evaluated 2026-12-14: all three eval cases score positive deltas (+0.52 / +0.39 / +0.20).
+Every change to this repository is recorded in [CHANGELOG.md](CHANGELOG.md) — Keep a Changelog format, dated entries, newest first (see CLAUDE.md for the convention). Latest, in one line: **Graders split into single-assertion graders with normalized front matter, eval-run artifacts made local-only, the changelog convention established, a new `channel-listing-optimizer` core agent bringing ei2's SEO/GEO listing methodology to the pack's distribution channels, and a new `container-image-reviewer` core agent judging the container image as a release artifact (pinned base/digest, non-root surface, signing, SBOM/provenance, tag and channel integration) from the repo's own PLAYBOOK_DEVOPS_CLI.md contract.**. Evaluated 2026-12-14: all three eval cases score positive deltas (+0.52 / +0.39 / +0.20).
 
 ## The playbooks
 
