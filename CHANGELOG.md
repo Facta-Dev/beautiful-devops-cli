@@ -4,6 +4,27 @@ All notable changes to this project are listed here. Versions follow
 [Semantic Versioning](https://semver.org/), and the version lives in
 `.claude-plugin/plugin.json`.
 
+## 2026-12-14
+
+### Changed
+
+- **Graders split into narrow single-assertion graders.** The compound
+  eval graders across the three skills were rewritten as one observable
+  check per grader — a single file check or one trace check — so a judge
+  can read and score each criterion independently; children of former
+  compound graders keep the numbering (12 graders for the port case, 11
+  for the release-wiring case, 10 for the review case).
+- **Grader front matter normalized.** Split graders carry only the
+  fields the installed eval CLI accepts — `type: llm`, `focus: trace`,
+  `weight: 1` — keeping the enum free of schema drift.
+- **Local eval artifacts stay uncommitted.** The runner writes runs
+  under `skills/<skill>/evals/results/`; `check-skill.py` skips a
+  `results` directory there and `.gitignore` covers the output, so
+  report pages and kept sandboxes remain local-only.
+- Established the changelog convention: every change to this repository
+  ships a dated entry here in the same change; README.md carries the
+  synthesis and link.
+
 ## [Unreleased]
 
 - Nothing yet: the pack was distilled from
