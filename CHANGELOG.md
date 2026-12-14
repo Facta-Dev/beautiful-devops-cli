@@ -6,6 +6,18 @@ All notable changes to this project are listed here. Versions follow
 
 ## 2026-12-14
 
+### Added
+
+- **The `channel-listing-optimizer` agent.** A core agent whose methodology
+  is Facta-Dev's adaptation of the ei2 GTM content-and-keyword archetypes
+  (https://facta.dev/products/ei2, MIT; see `CREDITS.md`): it mines the
+  search wording users actually use from in-repo evidence and audits the
+  distribution-channel listings — npm metadata, release notes, Homebrew
+  desc, WinGet locale manifests, Docker labels, installer docs — against
+  `PLAYBOOK_DEVOPS_CLI.md` §3.1, §5–§6, §11, §13–§14, returning a
+  [BLOCK]/[WARN]/[OK] findings list with artifact anchors and the smallest
+  fix, carrying the same no-fabricated-metrics guardrail.
+
 ### Changed
 
 - **Graders split into narrow single-assertion graders.** The compound

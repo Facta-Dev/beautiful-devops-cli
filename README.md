@@ -41,7 +41,7 @@ repository.
 
 ### Changelog
 
-Every change to this repository is recorded in [CHANGELOG.md](CHANGELOG.md) — Keep a Changelog format, dated entries, newest first (see CLAUDE.md for the convention). Latest, in one line: **Graders split into single-assertion graders with normalized front matter, eval-run artifacts made local-only, and the changelog convention established.**. Evaluated 2026-12-14: all three eval cases score positive deltas (+0.52 / +0.39 / +0.20).
+Every change to this repository is recorded in [CHANGELOG.md](CHANGELOG.md) — Keep a Changelog format, dated entries, newest first (see CLAUDE.md for the convention). Latest, in one line: **Graders split into single-assertion graders with normalized front matter, eval-run artifacts made local-only, the changelog convention established, and a new `channel-listing-optimizer` core agent bringing ei2's SEO/GEO listing methodology to the pack's distribution channels.**. Evaluated 2026-12-14: all three eval cases score positive deltas (+0.52 / +0.39 / +0.20).
 
 ## The playbooks
 
@@ -153,6 +153,9 @@ This repo carries the platform kit plane from
 [`ai-coding-playbook`](https://github.com/Facta-Dev/ai-coding-playbook):
 `.claude/agents`, `.claude/skills`, `.claude/commands`, and the
 `model-routing:ollama` block in `CLAUDE.md`.
+
+Some agents in this pack are Facta-Dev customizations of ei2 methodology
+agents (https://facta.dev/products/ei2), used under their MIT license.
 
 Verify or repair the wiring from the playbook checkout:
 
