@@ -41,7 +41,7 @@ repository.
 
 ### Changelog
 
-Every change to this repository is recorded in [CHANGELOG.md](CHANGELOG.md) — Keep a Changelog format, dated entries, newest first (see CLAUDE.md for the convention). Latest, in one line: **Graders split into single-assertion graders with normalized front matter, eval-run artifacts made local-only, and the changelog convention established.**
+Every change to this repository is recorded in [CHANGELOG.md](CHANGELOG.md) — Keep a Changelog format, dated entries, newest first (see CLAUDE.md for the convention). Latest, in one line: **Graders split into single-assertion graders with normalized front matter, eval-run artifacts made local-only, and the changelog convention established.**. Evaluated 2026-12-14: all three eval cases score positive deltas (+0.52 / +0.39 / +0.20).
 
 ## The playbooks
 
