@@ -1,6 +1,6 @@
 {
   "name": "beautiful-devops-cli",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Ship, review, and port CLI release pipelines: three skills distilled from the facta CLI release playbook (npm trusted publishing, one signed build per target, signed update channels), plus a policy pack that proves each rule fires.",
   "license": "MIT",
   "author": {
